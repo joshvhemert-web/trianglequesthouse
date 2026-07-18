@@ -1,0 +1,20 @@
+# Triangle Quest House
+
+> Triangle Quest House (TQH) is a Dungeons & Dragons and tabletop gaming community serving the Raleigh-Durham (Research Triangle) area of North Carolina. TQH organizes D&D one-shots, recurring campaigns, and tabletop board game meetups for players of all experience levels, from newcomers looking to join their first campaign to experienced groups seeking new tables.
+
+## Events
+
+- [Calendar](https://www.trianglequesthouse.com/calendar): Upcoming and recurring events, including D&D one-shots, campaigns, and tabletop/board game meetups. Events are a mix of in-person and virtual, and free or RSVP-only.
+
+## Community
+
+- [FAQ](https://www.trianglequesthouse.com/faq): Answers to common questions about joining events, what to expect, and how TQH works.
+- [Code of Conduct](https://www.trianglequesthouse.com/code-of-conduct): Community guidelines and expected behavior at TQH events.
+
+## Blog
+
+- [Quest Log](https://www.trianglequesthouse.com/quest-log): Blog with community updates, event recaps, and tabletop gaming content.
+
+## About
+
+Triangle Quest House exists to make tabletop gaming accessible and welcoming in the Raleigh-Durham area, connecting players with games, campaigns, and a community regardless of experience level.
